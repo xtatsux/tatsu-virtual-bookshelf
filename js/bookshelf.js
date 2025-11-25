@@ -2618,7 +2618,7 @@ class VirtualBookshelf {
                     lastGenerated: new Date().toISOString(),
 
                     // GitHub Pages URLを生成（リポジトリ名から推測）
-                    url: `https://karaage0703.github.io/karaage-virtual-bookshelf/static/${result.filename}`
+                    url: `https://bookshelf.highb.co/static/${result.filename}`
                 };
                 this.saveUserData();
 
